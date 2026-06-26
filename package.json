@@ -1,0 +1,75 @@
+{
+  "name": "ipedit",
+  "version": "1.1.0",
+  "description": "ipedit based electron",
+  "private": true,
+  "productName": "IPEdit",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron-forge start",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "package": "electron-forge package",
+    "make": "electron-forge make"
+  },
+  "keywords": [],
+  "author": "Aviosys",
+  "license": "ISC",
+  "devDependencies": {
+    "@electron-forge/cli": "^6.0.0-beta.55",
+    "@electron-forge/maker-deb": "^6.0.0-beta.55",
+    "@electron-forge/maker-rpm": "^6.0.0-beta.55",
+    "@electron-forge/maker-squirrel": "^6.0.0-beta.55",
+    "@electron-forge/maker-zip": "^6.0.0-beta.55",
+    "electron": "^37.2.0",
+    "electron-winstaller": "^5.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "axios-cookiejar-support": "^6.0.4",
+    "blueimp-md5": "^2.19.0",
+    "electron-squirrel-startup": "^1.0.0",
+    "fetch-cookie": "^3.1.0",
+    "lowdb": "^7.0.1",
+    "mqtt": "^5.14.0",
+    "node-fetch": "^3.3.2",
+    "qrcode": "^1.5.4",
+    "tough-cookie": "^5.1.2",
+    "update-electron-app": "^2.0.1"
+  },
+  "config": {
+    "forge": {
+      "packagerConfig": {},
+      "makers": [
+        {
+          "name": "@electron-forge/maker-squirrel",
+          "config": {
+            "name": "IPEdit"
+          }
+        },
+        {
+          "name": "@electron-forge/maker-zip",
+          "platforms": [
+            "darwin"
+          ]
+        },
+        {
+          "name": "@electron-forge/maker-deb",
+          "config": {}
+        },
+        {
+          "name": "@electron-forge/maker-rpm",
+          "config": {}
+        }
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aviosys101/aviosys.git"
+             
+  },
+  "bugs": {
+    "url": "https://github.com/aviosys101/aviosys/issues"
+  },
+  "homepage": "https://github.com/aviosys101/aviosys#readme"
+}
